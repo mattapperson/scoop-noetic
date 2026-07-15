@@ -1,0 +1,23 @@
+{
+  "version": "0.1.0",
+  "description": "Interactive coding agent CLI for the Noetic platform",
+  "homepage": "https://noetic.tools",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/mattapperson/noetic/releases/download/cli-v0.1.0/noetic-windows-x64.zip",
+      "hash": "8b03900c0dd19659a7debc420bf62b9e3b49c8b46a7a2eaa9ed33df98b0cfb0b"
+    }
+  },
+  "bin": "noetic.exe",
+  "checkver": {
+    "url": "https://noetic.tools/cli/latest.json",
+    "jsonpath": "$.version"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/mattapperson/noetic/releases/download/cli-v$version/noetic-windows-x64.zip"
+      }
+    }
+  }
+}
